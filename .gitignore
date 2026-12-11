@@ -1,0 +1,6 @@
+*.pt
+*.engine
+*.onnx
+*.jpg
+__pycache__/
+*.pyc
